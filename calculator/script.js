@@ -25,21 +25,19 @@ function divide(a, b) {
 // Operate function
 
 function operate(operator, a, b) {
-    if (operator === "+") {
-        return add(a, b);
+    let result;
+
+    if (operator === "+") result = add(a, b);
+    else if (operator === "-") result = subtract(a, b);
+    else if (operator === "*") result = multiply(a, b);
+    else if (operator === "/") result = divide(a, b);
+    else return "Wrong operator";
+
+    if (typeof result === "string") {
+        return result;
     }
-    else if (operator === "-") {
-        return subtract(a, b);
-    }
-    else if (operator === "*") {
-        return multiply(a, b);
-    }
-    else if (operator === "/") {
-        return divide(a, b);
-    }
-    else {
-        return "Wrong operator";
-    }
+
+    return Number(result.toFixed(10));
 }
 
 
@@ -241,8 +239,14 @@ document.addEventListener("keydown", (event) => {
 
     // Backspace
     else if (event.key === "Backspace") {
-        currentNumber = currentNumber.slice(0, -1);
-        display.textContent = currentNumber || "0";
+    if (justCalculated) {
+        justCalculated = false;
+        firstNumber = null;
+        operator = null;
+    }
+
+    currentNumber = currentNumber.slice(0, -1);
+    display.textContent = currentNumber || "0";
     }
 
     // Clear
