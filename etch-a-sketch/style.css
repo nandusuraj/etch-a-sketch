@@ -1,13 +1,16 @@
+
 #container {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(16, 1fr);
     width: 480px;
-    height: 480px;    
+    height: 480px;
 }
 
 .square {
-    width: 60px;
-    height: 60px;
-    background-color: blue;
-    flex-shrink:0;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+}
+
+.square.drawn {
+    background-color: black;
 }

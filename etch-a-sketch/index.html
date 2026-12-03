@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,10 +8,34 @@
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
-    <h1>Etch-a-Sketch</h1>
-    <button id="resize-btn">Change Grid Size</button>
-    <div id="container"></div>
-    
+    <header>
+        <p class="eyebrow">A LITTLE DIGITAL PLAYGROUND</p>
+        <h1>Etch-a-Sketch<span>.</span></h1>
+        <p class="subtitle">
+            Move your cursor across the canvas and let your creativity flow.
+        </p>
+    </header>
+
+    <main>
+        <section class="drawing-area">
+            <div class="board-label">
+                <span>YOUR CANVAS</span>
+                <span>16 × 16 GRID</span>
+            </div>
+
+            <div id="container"></div>
+        </section>
+
+        <div class="controls">
+            <button id="resize-btn">Change Grid Size ↗</button>
+            <p>Choose your grid size and start drawing.</p>
+        </div>
+    </main>
+
+    <footer>
+        BUILT WITH CURIOSITY & JAVASCRIPT
+    </footer>
 </body>
 </html>
