@@ -30,7 +30,7 @@ function createGrid(size) {
 
             container.appendChild(square);
 
-            square.addEventListener("mouseover", function() {
+            square.addEventListener("pointerover", function() {
                 square.classList.add("drawn");
             });
         }

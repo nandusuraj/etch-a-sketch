@@ -80,6 +80,8 @@ main {
     aspect-ratio: 1 / 1;
     grid-auto-rows: 1fr;
 
+    touch-action: none;
+
     background: white;
     border: 8px solid white;
     border-radius: 4px;
