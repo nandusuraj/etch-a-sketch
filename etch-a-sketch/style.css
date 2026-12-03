@@ -1,16 +1,139 @@
 
-#container {
-    display: grid;
-    grid-template-columns: repeat(16, 1fr);
-    width: 480px;
-    height: 480px;
+/* Reset */
+* {
+    box-sizing: border-box;
 }
 
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+
+    background: #f3efe6;
+    color: #292720;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    text-align: center;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: #8b806d;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 44px;
+    margin: 0;
+}
+
+h1 span {
+    color: #c47b45;
+}
+
+.subtitle {
+    color: #827b6e;
+    margin-top: 12px;
+    line-height: 1.5;
+}
+
+/* Main layout */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+}
+
+/* Drawing board section */
+.drawing-area {
+    width: min(480px, 100%);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.board-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    color: #827b6e;
+}
+
+/* Actual drawing board */
+#container {
+    display: grid;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    grid-auto-rows: 1fr;
+
+    background: white;
+    border: 8px solid white;
+    border-radius: 4px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+}
+
+/* Individual squares */
 .square {
-    background-color: white;
-    border: 1px solid #e5e7eb;
+    min-width: 0;
+    min-height: 0;
+    background: white;
+    border: 1px solid #eae8e2;
 }
 
 .square.drawn {
-    background-color: black;
+    background: #292720;
+}
+
+/* Controls */
+.controls {
+    text-align: center;
+}
+
+#resize-btn {
+    padding: 12px 24px;
+    background: #292720;
+    color: #f3efe6;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+#resize-btn:hover {
+    background: #555044;
+    transform: translateY(-2px);
+}
+
+#resize-btn:active {
+    transform: translateY(0);
+}
+
+.controls p {
+    font-size: 13px;
+    color: #827b6e;
+    margin-top: 12px;
+}
+
+/* Footer */
+footer {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #a49b8c;
+    text-align: center;
 }
