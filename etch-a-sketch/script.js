@@ -1,6 +1,19 @@
 
 const container = document.querySelector("#container");
 const resizeBtn = document.querySelector("#resize-btn");
+let isDrawing = false;
+
+document.addEventListener("pointerdown", function() {
+    isDrawing = true;
+});
+
+document.addEventListener("pointerup", function() {
+    isDrawing = false;
+});
+
+document.addEventListener("pointercancel", function() {
+    isDrawing = false;
+});
 
 // Resize button
 resizeBtn.addEventListener("click", function() {
@@ -30,8 +43,14 @@ function createGrid(size) {
 
             container.appendChild(square);
 
-            square.addEventListener("pointerover", function() {
+            square.addEventListener("pointerdown", function() {
                 square.classList.add("drawn");
+            });
+
+                square.addEventListener("pointerenter", function() {
+                    if (isDrawing) {
+                    square.classList.add("drawn");
+                }
             });
         }
     }
