@@ -20,22 +20,21 @@ resizeBtn.addEventListener("click", function() {
 
 // Create grid
 function createGrid(size) {
+    container.style.gridTemplateColumns = `repeat(${size}, 1fr)`;
+
     for (let j = 0; j < size; j++) {
         for (let i = 0; i < size; i++) {
             const square = document.createElement("div");
 
             square.classList.add("square");
-            square.style.width = `${480 / size}px`;
-            square.style.height = `${480 / size}px`;
 
             container.appendChild(square);
 
             square.addEventListener("mouseover", function() {
-                square.style.backgroundColor = "black";
+                square.classList.add("drawn");
             });
         }
     }
 }
-
 // Default grid: 16 × 16
 createGrid(16);
