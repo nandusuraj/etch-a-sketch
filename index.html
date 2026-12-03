@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Development Projects</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #111827;
+            color: #f9fafb;
+            min-height: 100vh;
+            padding: 60px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            color: #9ca3af;
+            margin-bottom: 45px;
+            line-height: 1.6;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .project {
+            background: #1f2937;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #374151;
+        }
+
+        .project h2 {
+            margin-bottom: 12px;
+        }
+
+        .project p {
+            color: #9ca3af;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .project a {
+            display: inline-block;
+            color: white;
+            background: #2563eb;
+            padding: 10px 16px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        .project a:hover {
+            background: #1d4ed8;
+        }
+
+        footer {
+            margin-top: 60px;
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+
+        <h1>My Projects.</h1>
+
+        <p class="subtitle">
+            A collection of projects I'm building while learning
+            web development through The Odin Project and other resources.
+        </p>
+
+        <section class="projects">
+
+            <article class="project">
+                <h2>Calculator</h2>
+
+                <p>
+                    A functional calculator built using HTML,
+                    CSS and JavaScript, with keyboard support.
+                </p>
+
+                <a href="calculator/">View Project →</a>
+            </article>
+
+            <article class="project">
+                <h2>Etch-a-Sketch</h2>
+
+                <p>
+                    An interactive drawing grid built using
+                    JavaScript and DOM manipulation.
+                </p>
+
+                <a href="etch-a-sketch/">View Project →</a>
+            </article>
+
+        </section>
+
+        <footer>
+            Built while learning web development.
+        </footer>
+
+    </main>
+</body>
+</html>
